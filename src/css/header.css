@@ -1,0 +1,96 @@
+/* header.css */
+
+nav {
+  background-color: #ffffff; /* blanco */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* sombra sutil */
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav div.max-w-7xl {
+  max-width: 112rem; /* 7xl en Tailwind es 112 rem aprox */
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex.items-center.space-x-3 > svg {
+  width: 2rem;
+  height: 2rem;
+  color: #16a34a; /* emerald-600 */
+}
+
+.flex.items-center.space-x-3 > span {
+  font-size: 1.25rem; /* 20px */
+  font-weight: bold;
+  color: #1f2937; /* gray-800 */
+}
+
+.hidden.md\\:flex {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hidden.md\\:flex {
+    display: flex;
+  }
+}
+
+.hidden.md\\:flex > a {
+  color: #4b5563; /* gray-600 */
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.hidden.md\\:flex > a:hover {
+  color: #16a34a; /* emerald-600 */
+}
+
+button.bg-emerald-500 {
+  background-color: #16a34a;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(22, 163, 74, 0.4);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+  display: flex;
+  align-items: center;
+}
+
+button.bg-emerald-500:hover {
+  background-color: #15803d; /* emerald-600 */
+}
+
+button.bg-emerald-500 svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: 0.25rem;
+  stroke: white;
+}
+
+button.md\\:hidden {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  color: #4b5563; /* gray-600 */
+  transition: color 0.15s ease-in-out;
+}
+
+button.md\\:hidden:hover {
+  color: #16a34a; /* emerald-600 */
+}
+
+button.md\\:hidden svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
